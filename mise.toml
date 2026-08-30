@@ -1,0 +1,14 @@
+[tools]
+java = "25"
+
+[tasks.build]
+description = "Compile"
+run = "make build"
+
+[tasks.run]
+description = "Build and run"
+run = "make run"
+
+[tasks.clean]
+description = "Remove build output"
+run = "make clean"
